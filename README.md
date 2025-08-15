@@ -17,4 +17,10 @@ npm i -D expo-router@latest @expo/cli@latest
 # start with clean cache
 npx expo start -c
 
-11:00
+# setup nativewind
+https://www.nativewind.dev/docs/getting-started/installation
+
+
+50:00
+
+
